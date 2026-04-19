@@ -1,0 +1,2 @@
+im writing data into my text file
+Hey this is an appened line
